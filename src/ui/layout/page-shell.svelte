@@ -32,6 +32,7 @@
     {@render children()}
   </main>
   <footer class="border-t border-stone-200 bg-stone-50 py-4 text-center text-xs text-stone-600">
-    Trò chơi mô phỏng, không phải tư vấn pháp lý. Mã nguồn theo giấy phép Apache-2.0.
+    <p>Trò chơi mô phỏng, không phải tư vấn pháp lý. Mã nguồn theo giấy phép Apache-2.0.</p>
+    <p class="mt-1">Made by <a class="underline hover:text-police-700" href="https://miti99.com">miti99</a> with ❤️</p>
   </footer>
 </div>
